@@ -48,6 +48,5 @@ public class ActividadClases4 {
         String contenidoMostrar3=persona3.mostrar();
         System.out.println(contenidoMostrar3);
         
-        personas1.imprimirNombre(persona: persona2,edad: 30);
     }
 }
